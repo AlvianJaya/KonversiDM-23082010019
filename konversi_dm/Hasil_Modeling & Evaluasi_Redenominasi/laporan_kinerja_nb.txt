@@ -1,0 +1,11 @@
+MODEL PERFORMA REPORT - REDENOMINASI
+Akurasi: 81.15%
+
+              precision    recall  f1-score   support
+
+ Negatif (0)       0.79      0.80      0.80       168
+ Positif (1)       0.83      0.82      0.82       198
+
+    accuracy                           0.81       366
+   macro avg       0.81      0.81      0.81       366
+weighted avg       0.81      0.81      0.81       366

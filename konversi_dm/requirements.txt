@@ -1,0 +1,8 @@
+pandas
+youtube-comment-downloader
+ipykernel
+matplotlib
+seaborn
+wordcloud
+scikit-learn
+joblib
